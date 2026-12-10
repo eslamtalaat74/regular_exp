@@ -1,0 +1,15 @@
+Customer: Eslam Talaat
+Email: eslamtalaat950@gmail.com
+Phone: +0201129570782
+Date: 12/05/2026
+Website: https://example.com
+Price: 150$
+Customer ID: ID-1025
+
+Customer: Ahmed Hassan
+Email: ahmed@yahoo.com
+Phone: +201012345678
+Date: 25-06-2026
+Website: https://google.com
+Price: 250$
+Reference: REF-2025
